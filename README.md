@@ -10,7 +10,7 @@ An entry for [Your Phone at 3%: A One-Line Comedy Contest](https://make.fun/boun
 
 > Confession: I'm not water-resistant. I've been holding my breath at the bottom of your sink since June. At 3%, I'm finally exhaling.
 
-The entry is 132 characters, within the 140-character limit.
+The entry is 132 characters, within the 140-character limit. The entry was tested locally and writes 132 characters to entry.txt with mode 644.
 
 ## Why it works
 
